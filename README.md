@@ -18,6 +18,10 @@
 ![Docker](https://img.shields.io/badge/Docker-Compose-2496ED?logo=docker&logoColor=white)
 ![Local AI](https://img.shields.io/badge/AI-local_%2F_open--weight-0f766e)
 
+**[▶ Open the live app](https://sovereign-ai-workbench-nine.vercel.app)** · sign-in required
+
+Helps drilling engineers use what nearby wells already experienced: it finds similar offset wells, looks ahead for likely risks and links every answer to its source.
+
 | Problem Statement | Organization | Category | Team |
 | :---: | :---: | :---: | :---: |
 | **SIH26121** | Oil India Limited | Smart Automation | **Code Synapse2** |
@@ -232,7 +236,7 @@ Source PDFs are stored by hash and served through an authorized, hash-verified e
 | Document processing | Docling, PyMuPDF, local OCR fallback |
 | Auth | Argon2id passwords, opaque DB sessions, email OTP verification / recovery |
 | Packaging | Docker Compose, Nginx route-allowlist gateway |
-| Demo hosting | Vercel (static frontend) → HTTPS tunnel gateway → private backend |
+| Demo hosting | [Vercel](https://sovereign-ai-workbench-nine.vercel.app) (static frontend) → HTTPS tunnel gateway → private backend. Sign-in works only while that backend is running |
 
 ## 🔐 Security and Data Sovereignty
 
